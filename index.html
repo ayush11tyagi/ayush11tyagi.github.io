@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Ayush Tyagi | Computer Science Undergraduate</title>
+  <title>Ayush Tyagi | Cloud Computing, AI &amp; Full Stack</title>
   <meta name="description" content="Explore Ayush Tyagi’s work in cloud computing, AI and databases, his full-stack development internship at Sponskart, and his Microsoft and Oracle certifications.">
   <meta name="author" content="Ayush Tyagi">
   <meta name="theme-color" content="#ffffff">
@@ -11,8 +11,8 @@
   <link rel="canonical" href="https://ayush11tyagi.github.io/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_IN">
-  <meta property="og:title" content="Ayush Tyagi | Computer Science Undergraduate">
-  <meta property="og:description" content="Computer Science undergraduate at GLA University, Mathura. My work spans cloud computing, AI and databases. I interned in full-stack development at Sponskart.">
+  <meta property="og:title" content="Ayush Tyagi | Cloud Computing, AI &amp; Full Stack">
+  <meta property="og:description" content="Explore my work in cloud computing, AI and databases, including my real-time surveillance project and my full-stack internship at Sponskart.">
   <meta property="og:url" content="https://ayush11tyagi.github.io/">
   <meta property="og:image" content="https://ayush11tyagi.github.io/assets/cloud-code.webp">
   <meta property="og:image:alt" content="Glass cloud and code brackets above a stack of blue tiles">
@@ -29,7 +29,7 @@
     "mainEntity": {
       "@type": "Person",
       "name": "Ayush Tyagi",
-      "description": "Computer Science undergraduate at GLA University, Mathura. Areas of work include cloud computing, AI and databases. Former full-stack development intern at Sponskart.",
+      "description": "Ayush Tyagi studies Computer Science at GLA University, Mathura. His experience includes an AI surveillance project and a full-stack development internship at Sponskart.",
       "knowsAbout": ["Cloud computing", "Artificial intelligence", "Databases", "Full-stack development", "Oracle Cloud Infrastructure", "Azure SQL", "Vector search", "Python", "Java"],
       "sameAs": ["https://github.com/ayush11tyagi", "https://www.linkedin.com/in/ayush-tyagi-9286223a0"]
     }
@@ -38,6 +38,7 @@
   <script>
     // Set the saved palette before the first paint, even when opened as a local file.
     try {
+      if (localStorage.getItem("at-motion") === "off") document.documentElement.dataset.motion = "off";
       if (localStorage.getItem("at-theme") === "dark") document.documentElement.dataset.theme = "dark";
     } catch {}
     document.documentElement.classList.add("js");
@@ -49,6 +50,8 @@
   <!-- In-page icons keep file:// use and offline previews working. -->
   <svg class="icon-set" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
     <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="2.8"/><path d="m3 6.5 8 5.9q1 .7 2 0l8-5.9"/></symbol>
+    <symbol id="pause" viewBox="0 0 24 24"><path stroke-width="3.3" d="M8 5v14M16 5v14"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path d="M7 4 20 12 7 20Z"/></symbol>
     <symbol id="moon" viewBox="0 0 24 24"><path d="M21 13.3A9.2 9.2 0 0 1 10.7 3a9.25 9.25 0 1 0 10.3 10.3Z"/></symbol>
     <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4m0-14.2-1.4 1.4M6.3 17.7l-1.4 1.4"/></symbol>
     <symbol id="menu" viewBox="0 0 24 24"><path d="M3 5.5h18M3 12h18M3 18.5h18"/></symbol>
@@ -98,12 +101,43 @@
   <main id="main">
     <!-- About and profile links -->
     <section id="about" class="hero" aria-labelledby="name">
+      <div class="aurora" aria-hidden="true"></div>
+      <svg class="waves" aria-hidden="true" viewBox="0 0 1250 600" preserveAspectRatio="none">
+        <defs>
+          <linearGradient id="ripple" x1="0" x2="1" y1="0" y2="0">
+            <stop stop-color="#fff" stop-opacity="0"/>
+            <stop offset=".24" stop-color="#fff" stop-opacity=".85"/>
+            <stop offset=".58" stop-color="#fff" stop-opacity=".42"/>
+            <stop offset="1" stop-color="#fff" stop-opacity=".9"/>
+          </linearGradient>
+          <path id="strand" d="M-20 620C275 730 476 298 792 430S1166 400 1350 26"/>
+        </defs>
+        <g fill="none" stroke="url(#ripple)" stroke-width="1.15">
+          <use href="#strand"/>
+          <use href="#strand" transform="translate(2 -11) skewY(0.80)"/>
+          <use href="#strand" transform="translate(4 -22) skewY(1.60)"/>
+          <use href="#strand" transform="translate(6 -33) skewY(2.40)"/>
+          <use href="#strand" transform="translate(8 -44) skewY(3.20)"/>
+          <use href="#strand" transform="translate(10 -55) skewY(4.00)"/>
+          <use href="#strand" transform="translate(12 -66) skewY(4.80)"/>
+          <use href="#strand" transform="translate(14 -77) skewY(5.60)"/>
+          <use href="#strand" transform="translate(16 -88) skewY(6.40)"/>
+          <use href="#strand" transform="translate(18 -99) skewY(7.20)"/>
+          <use href="#strand" transform="translate(20 -110) skewY(8.00)"/>
+          <use href="#strand" transform="translate(22 -121) skewY(8.80)"/>
+          <use href="#strand" transform="translate(24 -132) skewY(9.60)"/>
+          <use href="#strand" transform="translate(26 -143) skewY(10.40)"/>
+          <use href="#strand" transform="translate(28 -154) skewY(11.20)"/>
+          <use href="#strand" transform="translate(30 -165) skewY(12.00)"/>
+          <use href="#strand" transform="translate(32 -176) skewY(12.80)"/>
+        </g>
+      </svg>
       <div class="wrap hero-body">
         <div class="intro">
           <p class="hello">Hello, I’m</p>
           <h1 id="name">Ayush Tyagi<span>.</span></h1>
-          <p class="role">Computer Science Undergraduate</p>
-          <p class="summary">I study at GLA University, Mathura. My work spans cloud computing, AI and databases. I also completed a full-stack development internship at Sponskart.</p>
+          <p class="role">Cloud Computing <span aria-hidden="true">·</span> AI <span aria-hidden="true">·</span> Full Stack</p>
+          <p class="summary">I study Computer Science at GLA University, Mathura. I built an AI system for real-time incident detection and interned in full-stack development at Sponskart.</p>
           <div class="actions">
             <a href="#projects" class="button primary"><svg aria-hidden="true"><use href="#folder"/></svg>View Projects</a>
             <a href="Ayush_Tyagi_Resume.pdf" download class="button secondary"><svg aria-hidden="true"><use href="#download"/></svg>Download Resume<span class="sr-only"> (PDF)</span></a>
@@ -116,12 +150,13 @@
           </div>
         </div>
         <div class="sculpture" aria-hidden="true">
+          <div class="halo"></div>
           <svg class="orbit" viewBox="0 0 640 540" fill="none">
             <g transform="rotate(-19 320 275)" stroke="currentColor">
               <ellipse cx="320" cy="275" rx="317" ry="124" stroke-dasharray="5 6"/>
               <ellipse cx="320" cy="275" rx="296" ry="110" opacity=".42"/>
-              <circle cx="13" cy="244" r="5" fill="currentColor"/>
-              <circle cx="599" cy="334" r="4" fill="currentColor"/>
+              <circle class="orbiter" cx="13" cy="244" r="5" fill="currentColor"/>
+              <circle class="orbiter" cx="599" cy="334" r="4" fill="currentColor"/>
             </g>
             <g stroke="currentColor" stroke-width="2" stroke-linecap="round">
               <path d="M97 129h12m-6-6v12M528 44h10m-5-5v10M70 394h9m-4.5-4.5v9M592 249h11m-5.5-5.5v11"/>
@@ -130,6 +165,9 @@
           </svg>
           <img src="assets/cloud-code.webp" alt="" width="1254" height="1254" fetchpriority="high">
         </div>
+        <button class="motion-toggle icon-button js-only" type="button" title="Pause animations" aria-label="Pause animations">
+          <svg aria-hidden="true"><use href="#pause"/></svg>
+        </button>
       </div>
     </section>
 

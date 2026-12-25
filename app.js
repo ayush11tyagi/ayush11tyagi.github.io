@@ -103,3 +103,37 @@ copyButton.addEventListener("click", async () => {
     copyStatus.textContent = "";
   }, 3600);
 });
+
+// The pause setting also applies to scroll entrances. OS motion settings take priority.
+const motionToggle = document.querySelector(".motion-toggle");
+const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+function syncMotion() {
+  const paused = root.dataset.motion === "off";
+  const label = paused ? "Play animations" : "Pause animations";
+  motionToggle.title = label;
+  motionToggle.setAttribute("aria-label", label);
+  setIcon(motionToggle, paused ? "play" : "pause");
+}
+syncMotion();
+motionToggle.addEventListener("click", () => {
+  document.querySelector(".intro").classList.add("entered");
+  if (root.dataset.motion === "off") delete root.dataset.motion;
+  else root.dataset.motion = "off";
+  syncMotion();
+  try { localStorage.setItem("at-motion", root.dataset.motion || "on"); } catch {}
+});
+
+if ("IntersectionObserver" in window) {
+  const entrance = new IntersectionObserver(entries => {
+    for (const entry of entries) {
+      if (!entry.isIntersecting) continue;
+      entrance.unobserve(entry.target);
+      if (root.dataset.motion !== "off" && !reducedMotion.matches) {
+        entry.target.classList.add("in-view");
+        entry.target.addEventListener("animationend", () => entry.target.classList.remove("in-view"), {once: true});
+      }
+    }
+  }, {rootMargin: "0px 0px -5% 0px"});
+  document.querySelectorAll(".project, .skills-grid, .job, .credentials, .education-grid, .contact-inner")
+    .forEach(section => entrance.observe(section));
+}
